@@ -1,0 +1,126 @@
+{
+  "arc": 17,
+  "name": "Agency Building",
+  "purpose": "The final arc. The example design studio itself is the boss: operations, finance, growth, and delegation — run as an example studio.",
+  "stats": ["STG", "COM"],
+  "episodes": [
+    {
+      "name": "Operations",
+      "lore": "A studio is a machine that turns signed contracts into shipped work without the founder touching every gear. The SOP is that machine's blueprint. If a new contractor cannot follow it cold, it is not an SOP — it is a diary.",
+      "theory": [
+        "SOPs & process documentation",
+        "Project management systems",
+        "QA gates",
+        "Knowledge management",
+        "Capacity planning"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Delivery SOP",
+          "brief": "Write the example design studio's delivery SOP — from signed contract to handover — seeded by the Arc 15 boss's process trail.",
+          "deliverable": "The SOP with stage gates and owner per step.",
+          "acceptance_criteria": [
+            "Every stage has an entry/exit condition",
+            "QA gates positioned where errors are cheapest to catch",
+            "A new contractor could follow it cold"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "STG": 2, "COM": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Finance & Team",
+      "lore": "Utilization, effective rate, margin, runway — four numbers that decide whether the example design studio is a business or an expensive hobby. The model must answer 'when can we hire?' with a number, not a feeling. Connect it to a realistic runway plan.",
+      "theory": [
+        "Agency economics (utilization, effective rate, project margin)",
+        "Runway modelling",
+        "Hiring vs contracting",
+        "Delegation & review",
+        "Pay structures (local market context)"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Financial Model",
+          "brief": "Build the example design studio's financial model: rates, capacity, costs, runway scenarios — connect to a pre-launch runway plan.",
+          "deliverable": "Simple model (sheet) + three scenarios (lean, expected, growth).",
+          "acceptance_criteria": [
+            "Effective hourly rate derived, not asserted",
+            "Scenarios include a business registration cost timeline",
+            "The model answers 'when can we hire?' with a number"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "STG": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Growth",
+      "lore": "Three channels, worked weekly, beat ten channels admired monthly. The acquisition plan must survive contact with delivery weeks — if the plan only works when the studio is idle, it is a plan for staying idle. Leading indicators tell you in week 4 whether week 12 will work.",
+      "theory": [
+        "Studio positioning & niching",
+        "Client acquisition channels",
+        "Referral systems",
+        "Content & portfolio as pipeline",
+        "Partnerships"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The 90-Day Plan",
+          "brief": "The 90-day client acquisition plan for the example design studio.",
+          "deliverable": "Channel plan with weekly actions, targets, and a pipeline tracker.",
+          "acceptance_criteria": [
+            "≤3 channels (focus is the test)",
+            "Weekly actions fit alongside delivery work honestly",
+            "Leading indicators defined so week 4 tells you if week 12 will work"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "STG": 3, "COM": 1 },
+          "critic_review": true
+        },
+        {
+          "type": "mini_boss",
+          "name": "The First Command",
+          "brief": "Run one real project with at least one delegated workstream (a collaborator or contractor) managed through your SOP, with a structured review of the delegated work.",
+          "deliverable": "Delegation brief + review notes + what the SOP got wrong, fixed.",
+          "acceptance_criteria": [
+            "The brief was sufficient (measured by rework needed)",
+            "Review was specific and usable",
+            "SOP updated from reality, with diffs shown"
+          ],
+          "est_minutes": 180,
+          "xp": 200,
+          "stat_weights": { "STG": 3, "COM": 2 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "The Studio",
+    "brief": "Operate the example design studio as a functioning team: one full client project executed through documented SOPs with a collaborator or contractor, retro'd honestly.",
+    "deliverable": "Complete project trail through every system built in Arcs 8, 12, 15, 16, 17 + joint retro + the state-of-the-studio memo.",
+    "acceptance_criteria": [
+      "Every studio system was actually used, not performed",
+      "Margin known, not guessed",
+      "The retro names the weakest system with its fix",
+      "The memo could be shown to a future hire as 'this is how we work'"
+    ],
+    "est_minutes": 300,
+    "xp": 500,
+    "stat_weights": { "STG": 4, "COM": 3 },
+    "rationale_required": true
+  }
+}

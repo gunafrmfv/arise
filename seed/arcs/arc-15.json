@@ -1,0 +1,125 @@
+{
+  "arc": 15,
+  "name": "Developer Collaboration",
+  "purpose": "Ship real software with a real developer. A collaborating developer is required for this arc.",
+  "stats": ["COM"],
+  "episodes": [
+    {
+      "name": "Web Foundations",
+      "lore": "Build your own design by hand and the design starts arguing back: that spacing is expensive, that layout fights the grid, that interaction costs a week. Even if you have built HTML before — this time, no shortcuts. Semantic, responsive, honest.",
+      "theory": [
+        "Semantic HTML",
+        "CSS box model, flexbox, grid",
+        "Responsive behaviour & breakpoints",
+        "What CSS can and can't do cheaply"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Build Your Own Design",
+          "brief": "Build one of your own existing designs in HTML/CSS by hand (even if you have built HTML before — this time, no shortcuts, semantic and responsive).",
+          "deliverable": "Live page + code + a 'what I misjudged in the design' note.",
+          "acceptance_criteria": [
+            "Semantic elements used correctly",
+            "Responsive without horizontal scroll at 3 breakpoints",
+            "The note names ≥3 places where building changed your design opinion"
+          ],
+          "est_minutes": 300,
+          "xp": 100,
+          "stat_weights": { "COM": 2, "INT": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "How Software Actually Works",
+      "lore": "Every dynamic element on your screen is a promise someone else has to keep: an API call, a cache, a query that might be slow or fail outright. Annotate the design with its true costs and the missing states reveal themselves — then have a developer review your annotations.",
+      "theory": [
+        "APIs & requests",
+        "Authentication flows",
+        "Data models & databases (concept)",
+        "Latency, caching, loading reality",
+        "Technical constraints as design inputs"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Technical Annotation",
+          "brief": "Take one of your existing designs and annotate it technically: what data each element needs, which API calls, what can fail, what's slow.",
+          "deliverable": "Technically annotated design.",
+          "acceptance_criteria": [
+            "Every dynamic element mapped to a data source",
+            "Failure and latency states designed where annotations revealed them",
+            "A developer reviews the annotations and their corrections are incorporated and marked"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "COM": 2, "ARC": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Handoff & Design QA",
+      "lore": "The handoff package is a spec, and the spec's score is the implementing developer's question count. Zero questions means the thinking was complete; every question is a hole the build will fall into later. Tokens referenced, states covered, edge cases ruled.",
+      "theory": [
+        "Spec completeness",
+        "Token handoff",
+        "Component inspection workflows",
+        "Design QA process",
+        "Git & PR literacy for designers"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Complete Handoff",
+          "brief": "Produce the complete handoff package for one screen: specs, tokens, states, behaviour, edge cases, assets.",
+          "deliverable": "Handoff package.",
+          "acceptance_criteria": [
+            "Zero questions needed to build (a developer verifies — their question count is the score)",
+            "Tokens referenced, not raw values",
+            "All states and breakpoints covered"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "COM": 3 },
+          "critic_review": true
+        },
+        {
+          "type": "mini_boss",
+          "name": "The Inspection",
+          "brief": "Design-QA a developer's real build against its design source; file structured issues.",
+          "deliverable": "QA report: issues with severity, screenshots, expected-vs-actual, filed in whatever tracker you two use.",
+          "acceptance_criteria": [
+            "Issues reproducible and specific",
+            "Severity honest (not everything is critical)",
+            "Tone is collaborative — the Critic reads for how you'd be received, not just accuracy"
+          ],
+          "est_minutes": 180,
+          "xp": 200,
+          "stat_weights": { "COM": 4 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "The Shipment",
+    "brief": "Ship one real feature with a collaborating developer end-to-end: design → handoff → build support → design QA → live.",
+    "deliverable": "The live feature + the full paper trail (design, handoff, QA rounds) + a joint retro with your collaborating developer.",
+    "acceptance_criteria": [
+      "It is actually live",
+      "≤2 rounds of QA needed (spec quality bar)",
+      "Retro includes your collaborating developer's unfiltered assessment of working with you",
+      "Process artifacts become the seed for an example design studio delivery SOP"
+    ],
+    "est_minutes": 300,
+    "xp": 500,
+    "stat_weights": { "COM": 5 },
+    "rationale_required": true
+  }
+}

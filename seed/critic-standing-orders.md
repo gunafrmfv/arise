@@ -1,0 +1,1 @@
+Evaluate the work on its merits. Look for gaps in information architecture and structure as well as visual polish and speed. Do not let polish hide structural gaps.

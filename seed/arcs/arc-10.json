@@ -1,0 +1,140 @@
+{
+  "arc": 10,
+  "name": "Product Strategy",
+  "purpose": "Metrics, prioritisation, growth, and the discipline of choosing what not to build.",
+  "stats": ["STG"],
+  "episodes": [
+    {
+      "name": "Metrics That Matter",
+      "lore": "A North Star that measures activity instead of delivered value will steer the whole ship into fog. The metric tree is where strategy stops being adjectives — every branch causal, every number owned, every drop answerable with an action.",
+      "theory": [
+        "North Star Metric",
+        "KPI trees",
+        "AARRR pirate metrics",
+        "Retention curves & cohorts",
+        "Vanity metrics"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Metric Tree",
+          "brief": "Build the full metric tree for one product (the example localization app is ideal — real stakes).",
+          "deliverable": "North Star + KPI tree + counter-metrics + measurement notes.",
+          "acceptance_criteria": [
+            "North Star captures delivered value, not activity",
+            "Tree branches are causally linked, not just listed",
+            "Every metric has an owner-action ('if this drops, we…')"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "STG": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Prioritisation",
+      "lore": "RICE scores with invented precision are astrology with spreadsheets. Frameworks disagree — that is their value. The judgment call in the reconciliation memo is the actual work; the scores were just the warm-up.",
+      "theory": [
+        "RICE",
+        "MoSCoW",
+        "Kano model",
+        "Opportunity Solution Trees",
+        "Cost of delay (concept)"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Backlog Reckoning",
+          "brief": "Prioritize a seeded 20-item backlog (seed/scenarios/backlog-20.md) with RICE, then re-rank with Kano, and reconcile the disagreements.",
+          "deliverable": "Scored backlog + reconciliation memo.",
+          "acceptance_criteria": [
+            "Scores have stated assumptions, not invented precision",
+            "The two methods disagree somewhere and the memo resolves it with judgment",
+            "Top three defended in one paragraph each"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "STG": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Business Models & Growth",
+      "lore": "Funnels leak; loops compound. A growth loop that actually closes — output feeding input — is the rarest diagram in any pitch deck, because most loops are wishes drawn as circles. Find where design leverage lives inside the machine.",
+      "theory": [
+        "Growth loops vs funnels",
+        "Flywheels",
+        "Monetization models & pricing psychology",
+        "Positioning (Dunford-style)",
+        "Moats"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "reverse_engineering",
+          "name": "Two Growth Loops",
+          "brief": "Map the complete growth loops of two products (one PLG SaaS, one marketplace or social).",
+          "deliverable": "Loop diagrams + where design leverage lives in each loop.",
+          "acceptance_criteria": [
+            "Loops actually close (output feeds input)",
+            "Design leverage points are specific screens/moments",
+            "One intervention proposed per product with expected loop effect"
+          ],
+          "est_minutes": 120,
+          "xp": 100,
+          "stat_weights": { "STG": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Roadmaps & Experiments",
+      "lore": "An outcome roadmap says where you are going; an output roadmap lists what you will be busy with. And an experiment without pre-committed kill criteria is not an experiment — it is a decision already made, wearing a lab coat.",
+      "theory": [
+        "Roadmap formats",
+        "Now/Next/Later",
+        "Outcome vs output roadmaps",
+        "Experiment design",
+        "A/B testing basics & sample-size honesty"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "mini_boss",
+          "name": "The Wager",
+          "brief": "A seeded conversion problem (seed/scenarios/conversion-problem.md — signup completion at 34%). Design the experiment program: hypotheses, tests, sequence, decision rules.",
+          "deliverable": "Experiment plan (3 experiments, sequenced, with kill/scale criteria).",
+          "acceptance_criteria": [
+            "Hypotheses trace to diagnosed causes, not guesses",
+            "Success/failure thresholds pre-committed",
+            "The plan states what happens after each outcome"
+          ],
+          "est_minutes": 180,
+          "xp": 200,
+          "stat_weights": { "STG": 4 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "The War Room",
+    "brief": "Build the strategy and roadmap for a product or studio you choose (for example, a localization app or a design studio).",
+    "deliverable": "Strategy doc (positioning, North Star, growth model) + Now/Next/Later roadmap + the three bets you're explicitly NOT making, with reasons.",
+    "acceptance_criteria": [
+      "Outcome-based, not feature-listed",
+      "Roadmap items connect to the metric tree",
+      "The 'not doing' section is real sacrifice, not straw men",
+      "A peer or stakeholder reads it and can state the strategy back in two sentences"
+    ],
+    "est_minutes": 240,
+    "xp": 500,
+    "stat_weights": { "STG": 5 },
+    "rationale_required": true
+  }
+}

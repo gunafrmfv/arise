@@ -1,0 +1,169 @@
+{
+  "arc": 4,
+  "name": "Workflow Design",
+  "purpose": "Design the logic beneath the pixels: flows, states, roles, edge cases, and automation. Systems thinking made concrete.",
+  "stats": ["ARC"],
+  "episodes": [
+    {
+      "name": "Flows",
+      "lore": "A flow diagram is a promise about how work moves. Sloppy notation is a sloppy promise. Happy-path thinking is how checkout flows lose money at step three — the unhappy paths are where the design actually lives.",
+      "theory": [
+        "Task flows vs user flows",
+        "Flow notation standards",
+        "Swimlane diagrams",
+        "Wireflows",
+        "Happy path thinking (and its dangers)"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "reverse_engineering",
+          "name": "Five Flows, Proper Notation",
+          "brief": "Document five task flows from real products in proper notation (include one multi-actor flow).",
+          "deliverable": "Five flow diagrams.",
+          "acceptance_criteria": [
+            "Consistent notation with a legend",
+            "Decision points are real decisions, not steps",
+            "The multi-actor flow uses swimlanes correctly"
+          ],
+          "est_minutes": 120,
+          "xp": 100,
+          "stat_weights": { "ARC": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "States & Logic",
+      "lore": "Every feature is secretly a state machine. The designer who cannot enumerate the states is designing the ideal state and praying. Uploads fail, networks drop, files duplicate — the machine must know what happens next in every case.",
+      "theory": [
+        "State machines",
+        "State transitions",
+        "Decision trees",
+        "Branching logic",
+        "The five UI states (ideal, empty, loading, partial, error)"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Upload Machine",
+          "brief": "Design the complete state machine for a file-upload feature — every state, every transition, every failure.",
+          "deliverable": "State diagram + transition table.",
+          "acceptance_criteria": [
+            "Covers cancel, retry, offline, oversize, duplicate, and partial-success",
+            "No unreachable states",
+            "Every error state has an exit"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "ARC": 3, "INT": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Multi-Role Systems",
+      "lore": "The moment a product has two kinds of users, permission questions multiply like dungeon spawns. Who can see, who can edit, who can delete, and what happens when the owner walks out the door — answer these before the pixels, or the pixels will lie.",
+      "theory": [
+        "RBAC fundamentals",
+        "Permission models (roles vs attributes)",
+        "Role matrices",
+        "Delegation & impersonation",
+        "Approval chains"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Permission Matrix",
+          "brief": "Design the full permission matrix for a project-management tool (for example, a team planning app — now formalize it).",
+          "deliverable": "Role × capability matrix + three edge-case rulings (e.g., 'owner leaves org').",
+          "acceptance_criteria": [
+            "Matrix is complete over CRUD + share + admin actions",
+            "Edge-case rulings are decisive",
+            "At least one deliberate simplification defended"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "ARC": 3, "STG": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Edge Cases & Recovery",
+      "lore": "Users will do everything you did not plan for, in an order you did not imagine, on a connection that dies mid-request. Edge cases are not edge — they are the daily weather of production software. Design the recovery, preserve the work.",
+      "theory": [
+        "Edge-case taxonomy",
+        "Error prevention vs recovery",
+        "Undo patterns",
+        "Conflict resolution",
+        "Offline & sync"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Checkout Edge Sweep",
+          "brief": "Edge-case sweep of a checkout flow: enumerate everything that can go wrong, then design the recovery for the worst five.",
+          "deliverable": "Edge-case inventory + five recovery designs (logic-level, minimal UI).",
+          "acceptance_criteria": [
+            "≥25 edge cases across input/system/human/timing categories",
+            "Recoveries preserve user work",
+            "The 'payment succeeded but confirmation failed' case is handled"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "ARC": 3, "INT": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Automation & Dependencies",
+      "lore": "Automation is a promise that runs while nobody watches. Triggers fire, conditions gate, actions cascade — and one careless loop can email a client forty times before breakfast. Design the machine that never embarrasses its owner.",
+      "theory": [
+        "Trigger–condition–action models",
+        "Dependency graphs",
+        "Notification logic",
+        "Escalation & timing rules",
+        "Idempotency (concept level)"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "mini_boss",
+          "name": "The Machine",
+          "brief": "Design the logic of a lightweight automation builder (Zapier-lite) for a project tool. No UI.",
+          "deliverable": "Automation model (triggers, conditions, actions), execution rules, failure handling, and three worked example automations.",
+          "acceptance_criteria": [
+            "Model composes (automations can chain) without infinite loops — loop prevention stated",
+            "Failures don't silently vanish",
+            "Examples cover a timing rule, a conditional, and a cross-object action"
+          ],
+          "est_minutes": 210,
+          "xp": 200,
+          "stat_weights": { "ARC": 4, "STG": 1 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "The Engine of Jira",
+    "brief": "Design Jira's workflow engine. Zero UI. Only logic.",
+    "deliverable": "Complete spec: issue states & transition rules, per-role permissions on transitions, validators/conditions/post-actions, edge cases (bulk moves, deleted states with live issues, cross-project moves), diagrams throughout.",
+    "acceptance_criteria": [
+      "An engineer could implement from this spec alone",
+      "Every transition names who, when, and what happens after",
+      "≥8 edge cases resolved decisively",
+      "No screenshot, mockup, or visual styling anywhere in the submission"
+    ],
+    "est_minutes": 240,
+    "xp": 500,
+    "stat_weights": { "ARC": 5 },
+    "rationale_required": true
+  }
+}

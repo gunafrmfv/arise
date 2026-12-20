@@ -1,0 +1,185 @@
+{
+  "arc": 2,
+  "name": "Understanding Users",
+  "purpose": "Replace your imagined user with real ones. Research is a craft skill, trained by doing it badly, then less badly.",
+  "stats": ["RES"],
+  "episodes": [
+    {
+      "name": "Psychology of Behaviour",
+      "lore": "Every app on your phone is running experiments on your brain. Streaks, defaults, social proof, loss framing — the machinery is visible once you learn to see it. See it first in others' work; then decide what kind of designer you are willing to be.",
+      "theory": [
+        "Mental models (deep)",
+        "Fogg Behaviour Model",
+        "Hook Model (and its ethics)",
+        "Habit loops",
+        "Core cognitive biases: anchoring, loss aversion, social proof, default effect, sunk cost"
+      ],
+      "examples": ["Duolingo streaks", "Amazon's default-driven checkout"],
+      "quests": [
+        {
+          "type": "reverse_engineering",
+          "name": "Bias Hunt",
+          "brief": "Find five cognitive biases actively exploited in apps on your phone.",
+          "deliverable": "Screenshot per bias + mechanism explanation + ethical verdict (fair play vs dark pattern).",
+          "acceptance_criteria": [
+            "Correct bias identification",
+            "Mechanism explained (not just labeled)",
+            "At least one borderline case argued honestly"
+          ],
+          "est_minutes": 120,
+          "xp": 100,
+          "stat_weights": { "RES": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Cognition",
+      "lore": "The human working memory holds about four things. Your admin panel asks for twelve. Every element on a screen is a withdrawal from a cognitive account that is always nearly overdrawn — audit the spending.",
+      "theory": [
+        "Working vs long-term memory",
+        "Attention & selective perception",
+        "Cognitive load: intrinsic/extraneous/germane",
+        "Hick's Law",
+        "Recognition vs recall",
+        "Decision fatigue"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Cognitive Load Audit",
+          "brief": "Full cognitive load audit of one genuinely complex screen (an admin panel or settings page).",
+          "deliverable": "Annotated screen: every element tagged intrinsic/extraneous load + a reduced version sketch.",
+          "acceptance_criteria": [
+            "Load types correctly distinguished",
+            "≥5 extraneous load sources found",
+            "The reduction sketch removes load without removing capability"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "RES": 2, "ARC": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Personas & Empathy",
+      "lore": "The persona with a stock photo and a favourite coffee order is fiction wearing a lanyard. Evidence-based personas are boring, narrow, and useful — they tell you what someone is trying to do and what they will not tolerate. Kill the fiction.",
+      "theory": [
+        "Evidence-based personas",
+        "Proto-personas",
+        "Empathy maps",
+        "Persona pitfalls & critiques",
+        "Behavioural segmentation"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Two Real Personas",
+          "brief": "Build two evidence-based personas from research or anonymized data you have access to (for example, product-planning user observations or anonymized interview notes).",
+          "deliverable": "Two personas + empathy maps + a 'what this persona is NOT' section each.",
+          "acceptance_criteria": [
+            "Every attribute traceable to evidence, not fiction",
+            "No stock-photo demographics padding",
+            "The NOT section prevents misuse"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "RES": 3, "COM": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Journeys & Pain Points",
+      "lore": "The project does not begin at kickoff and does not end at delivery. It begins when a stranger decides whether to trust you and ends when they decide whether to come back. Map a client journey end to end and you will find the leaks in the process.",
+      "theory": [
+        "Customer journey mapping",
+        "Touchpoints & channels",
+        "Moments of truth",
+        "Pain/gain mapping",
+        "Emotional curves"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Client Journey",
+          "brief": "Map the full journey of a hypothetical freelance client from first discovering a designer or studio through project delivery and follow-up.",
+          "deliverable": "End-to-end journey map with emotional curve and pain points.",
+          "acceptance_criteria": [
+            "Covers pre-engagement and post-delivery, not just the project",
+            "≥6 pain points with severity",
+            "Two moments of truth identified with evidence"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "RES": 2, "ARC": 1, "COM": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Accessibility & Trust",
+      "lore": "Accessibility is not a checklist you run at the end; it is whether a real person can use the thing at all. And trust is the invisible layer every conversion sits on. Both are earned in details most designers never audit — starting with your own site.",
+      "theory": [
+        "Inclusive design principles",
+        "WCAG overview (POUR)",
+        "Assistive technology basics",
+        "Trust signals & credibility",
+        "Dark patterns taxonomy (to recognize and refuse)"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Portfolio Accessibility Pass",
+          "brief": "Run an accessibility heuristic pass on your own portfolio site.",
+          "deliverable": "Issue log (WCAG-referenced) + fixes shipped for the top five.",
+          "acceptance_criteria": [
+            "Issues cite specific WCAG criteria",
+            "Contrast and keyboard nav actually tested, not assumed",
+            "Fixes verified live"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "RES": 2, "VIS": 1 },
+          "critic_review": true
+        },
+        {
+          "type": "mini_boss",
+          "name": "First Blood",
+          "brief": "Write an interview guide, then recruit and run two practice interviews (any two real people, such as a colleague and a non-designer).",
+          "deliverable": "Guide + recordings-or-notes + what you'd change about your own interviewing.",
+          "acceptance_criteria": [
+            "Guide avoids leading questions",
+            "≥3 follow-up probes used live",
+            "Self-critique names specific moments, not generalities"
+          ],
+          "est_minutes": 180,
+          "xp": 200,
+          "stat_weights": { "RES": 4, "COM": 1 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "Five Voices",
+    "brief": "Interview five real users of any product or workflow you can access (people with relevant domain knowledge, such as freelancers or agency practitioners, are ideal). Produce an insight report.",
+    "deliverable": "Research plan + interview guide + 5 sessions' notes + insight report (themes → insights → implications).",
+    "acceptance_criteria": [
+      "Participants are real and distinct",
+      "Insights are non-obvious (a violation if any insight is 'users want it easy')",
+      "Every insight traces to ≥2 participants",
+      "Implications are actionable design directions"
+    ],
+    "est_minutes": 180,
+    "xp": 500,
+    "stat_weights": { "RES": 4, "COM": 1 },
+    "rationale_required": true
+  }
+}

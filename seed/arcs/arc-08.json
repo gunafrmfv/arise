@@ -1,0 +1,140 @@
+{
+  "arc": 8,
+  "name": "Design Systems",
+  "purpose": "Build the machine that builds the product. This arc's boss ships as the example design studio's representative production system.",
+  "stats": ["ARC", "VIS"],
+  "episodes": [
+    {
+      "name": "Tokens & Foundations",
+      "lore": "A design system is a language, and tokens are its grammar. Primitive, semantic, component — three tiers, strictly separated, so that changing a brand colour touches one file and changing a theme touches none. Name by role, never by value; values are temporary, roles endure.",
+      "theory": [
+        "Token taxonomy (primitive → semantic → component)",
+        "Naming conventions",
+        "Aliasing & theming",
+        "Figma variables & modes",
+        "Foundations: type, space, colour, radius, elevation, motion"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Token Architecture",
+          "brief": "Design the full token architecture for a product (Arc 7's palette work may seed this).",
+          "deliverable": "Token spec: all tiers, naming scheme, theming demonstration (light/dark via aliases).",
+          "acceptance_criteria": [
+            "Three tiers correctly separated",
+            "Names describe role, not value",
+            "Switching theme requires touching only one tier"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "ARC": 2, "VIS": 2 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Components",
+      "lore": "A component is a promise: every state handled, every variant named, every stress survived. The forge test is long content, missing data, and a translator who doubles your string lengths. Components that only work in the happy demo are decoration.",
+      "theory": [
+        "Atomic design (and its limits)",
+        "Variants & properties",
+        "Component states discipline",
+        "Slots & composition",
+        "When NOT to componentize"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Five Core Components",
+          "brief": "Build five core components with complete variant sets in Figma (button, input, select, card, table row).",
+          "deliverable": "Figma link — components with all variants, states, and properties.",
+          "acceptance_criteria": [
+            "No missing states",
+            "Property naming consistent across components",
+            "Auto-layout resilient (stress-tested with long content)"
+          ],
+          "est_minutes": 300,
+          "xp": 100,
+          "stat_weights": { "ARC": 2, "VIS": 2 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Patterns & Documentation",
+      "lore": "An undocumented system is a private language — it dies with its author. Documentation is the difference between a component library and a design system: anatomy, behaviour, do/don't, and the accessibility notes nobody writes until a real user hits the gap.",
+      "theory": [
+        "Usage guidelines",
+        "Do/don't documentation",
+        "Content standards in systems",
+        "Documentation structure",
+        "The system as a product"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Document Three Components",
+          "brief": "Fully document three of your components as if for a five-person team.",
+          "deliverable": "Documentation pages (anatomy, behaviour, do/don't, content rules, accessibility notes).",
+          "acceptance_criteria": [
+            "A new designer could use the component correctly without asking",
+            "Do/don'ts are real failure modes, not padding",
+            "Accessibility notes are specific"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "COM": 2, "ARC": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Governance",
+      "lore": "Systems rot from the edges: the one-off button, the slightly-different card, the hex value pasted at midnight. Governance is the immune system — versioning, contribution rules, and the debt audit that finds the rot before it spreads.",
+      "theory": [
+        "Versioning & change management",
+        "Contribution models",
+        "Design debt",
+        "Adoption measurement",
+        "Deprecation"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "mini_boss",
+          "name": "The Audit",
+          "brief": "Audit an existing realistic product (the example planning app, if accessible, or any mid-size app) for visual and component inconsistency; produce a debt report.",
+          "deliverable": "Inconsistency inventory + severity ranking + a paydown plan sequenced by leverage.",
+          "acceptance_criteria": [
+            "≥30 inconsistencies catalogued with evidence",
+            "Ranking uses impact × spread, not annoyance",
+            "Paydown plan starts where fixes cascade widest"
+          ],
+          "est_minutes": 180,
+          "xp": 200,
+          "stat_weights": { "ARC": 3, "STG": 1 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "The Forge",
+    "brief": "Build a complete design system — foundations, 15 components, patterns, documentation. Build it to serve as a realistic design studio's production system.",
+    "deliverable": "Figma library (tokens + 15 components, all states/variants) + documentation + governance one-pager.",
+    "acceptance_criteria": [
+      "Everything from Episodes 8.1–8.4 applied at production grade",
+      "The system passes its own audit (run the Mini Boss method against it)",
+      "A developer confirms the tokens map cleanly to code",
+      "Treat it as a real studio's starting system — the Critic judges it as one"
+    ],
+    "est_minutes": 300,
+    "xp": 500,
+    "stat_weights": { "ARC": 3, "VIS": 3 },
+    "rationale_required": true
+  }
+}

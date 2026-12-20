@@ -1,0 +1,142 @@
+{
+  "arc": 11,
+  "name": "UX Research",
+  "purpose": "Method selection, usability testing, and synthesis at a professional bar — the full research cycle run alone.",
+  "stats": ["RES"],
+  "episodes": [
+    {
+      "name": "The Methods Landscape",
+      "lore": "Research method selection is a diagnosis problem: what kind of question is this, and where does it live on the attitudinal–behavioural map? Sometimes the right method is no method — decide and move. Knowing when not to research is also research maturity.",
+      "theory": [
+        "Qual vs quant",
+        "Attitudinal vs behavioural",
+        "Method selection frameworks",
+        "When NOT to research",
+        "Research ops basics"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Six Scenarios, Six Calls",
+          "brief": "For six seeded scenarios (seed/scenarios/research-scenarios.md — 'should we build X?', 'why is churn up?', etc.), choose the method and defend it.",
+          "deliverable": "Method-selection matrix with rationale.",
+          "acceptance_criteria": [
+            "Choices fit the question's position on the attitudinal/behavioural axes",
+            "At least one scenario answered 'don't research, decide'",
+            "Cost/speed trade-offs acknowledged"
+          ],
+          "est_minutes": 90,
+          "xp": 60,
+          "stat_weights": { "RES": 2 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Usability Testing",
+      "lore": "A usability test is an instrument, and a leading facilitator is a broken one. Tasks are goals, not instructions; the moment you say 'click the button,' you are testing nothing but obedience. Discipline in the script is what makes the findings real.",
+      "theory": [
+        "Moderated vs unmoderated",
+        "Task design & scenarios",
+        "Think-aloud protocol",
+        "Severity ratings",
+        "Facilitation discipline (not leading)"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Test Plan",
+          "brief": "Write the complete test plan for a product you can access — tasks, scenarios, success criteria, script.",
+          "deliverable": "Test plan + facilitation script.",
+          "acceptance_criteria": [
+            "Tasks are goals, not instructions ('find a way to…' not 'click the…')",
+            "Success criteria measurable per task",
+            "Script includes probe phrases that don't lead"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "RES": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Analysis & Synthesis",
+      "lore": "Synthesis is where research earns its keep — or quietly launders anecdotes into slides. Codes grounded in quotes, themes crossing sources, and the two-part quality bar: is this surprising AND actionable? Rerun your old work and measure how far you've come.",
+      "theory": [
+        "Affinity mapping",
+        "Thematic analysis",
+        "Atomic research (nuggets)",
+        "Insight quality bar",
+        "From insight to recommendation"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Second Synthesis",
+          "brief": "Analyze your Arc 2 boss-battle interview notes with formal thematic analysis — upgrade your earlier synthesis.",
+          "deliverable": "Coded data → themes → insights, with the audit trail visible.",
+          "acceptance_criteria": [
+            "Codes are grounded in quotes",
+            "Themes emerge from ≥2 sources",
+            "Each insight passes 'is this surprising AND actionable?'",
+            "Delta from your Arc 2 synthesis named honestly"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "RES": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Surveys & Behavioural Data",
+      "lore": "A survey is a self-administered interview with no one there to catch the confusion. One double-barreled question poisons a hundred responses. Pilot it, break it, fix it — the instrument must be calibrated before it measures anything.",
+      "theory": [
+        "Survey design & question bias",
+        "Scale construction",
+        "Heatmaps & session replay",
+        "Funnel analysis",
+        "Triangulation (mixed methods)"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "mini_boss",
+          "name": "The Instrument",
+          "brief": "Design and pilot a 10-question survey on a topic you'll actually use (e.g., what founders look for when hiring design studios).",
+          "deliverable": "Survey + pilot results (n≥5) + revision notes.",
+          "acceptance_criteria": [
+            "Zero leading or double-barreled questions",
+            "Scales consistent and labeled",
+            "Pilot revealed at least one broken question, fixed in v2"
+          ],
+          "est_minutes": 180,
+          "xp": 200,
+          "stat_weights": { "RES": 4 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "The Trial",
+    "brief": "Run a complete usability test: five participants, realistic product (your portfolio, a client's product, or the example localization app).",
+    "deliverable": "Plan → sessions (notes/recordings) → severity-rated findings → prioritized fix list → one-page stakeholder report.",
+    "acceptance_criteria": [
+      "Five real sessions completed",
+      "Findings severity-rated with consistent criteria",
+      "Fixes prioritized by severity × frequency",
+      "The stakeholder page lands the 'so what' in 60 seconds",
+      "Facilitation self-review included"
+    ],
+    "est_minutes": 300,
+    "xp": 500,
+    "stat_weights": { "RES": 5 },
+    "rationale_required": true
+  }
+}

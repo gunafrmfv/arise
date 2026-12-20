@@ -1,0 +1,206 @@
+{
+  "arc": 5,
+  "name": "Wireframing",
+  "purpose": "Structural thinking at speed. One hundred frames forged, twenty kept, the patterns extracted.",
+  "stats": ["INT", "ARC"],
+  "episodes": [
+    {
+      "name": "Lo-Fi Thinking",
+      "lore": "High fidelity lies early. A polished mockup smuggles decisions past your judgment that a sketch would have forced you to defend. Lo-fi is not laziness — it is honesty at the right resolution, cheap enough to throw away.",
+      "theory": [
+        "Fidelity levels and when each lies",
+        "Sketching techniques",
+        "Crazy 8s",
+        "Thumbnailing",
+        "Flow-first vs screen-first"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Three Rounds of Crazy 8s",
+          "brief": "Three rounds of Crazy 8s on three different prompts (a booking screen, a notification center, an empty state).",
+          "deliverable": "24 sketches, photographed.",
+          "acceptance_criteria": [
+            "Self-check — no round abandoned early; variety within each round"
+          ],
+          "est_minutes": 90,
+          "xp": 60,
+          "stat_weights": { "INT": 2 },
+          "critic_review": false
+        }
+      ]
+    },
+    {
+      "name": "Layout & Hierarchy",
+      "lore": "Layout is an argument about what matters. Ten different layouts of the same content are ten different arguments — and if your ten look like one layout shuffled, you have only ever had one idea. Force the divergence.",
+      "theory": [
+        "Layout archetypes",
+        "F and Z scanning patterns",
+        "Content priority mapping",
+        "Above-the-fold myths",
+        "Rough grid thinking"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Ten Dashboards",
+          "brief": "Ten distinct layout sketches for the same dashboard brief — force divergence.",
+          "deliverable": "10 layouts + a one-line rationale each.",
+          "acceptance_criteria": [
+            "Genuinely distinct structures, not shuffles",
+            "Content priority visibly drives each layout",
+            "The two strongest identified with argument"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "INT": 2, "VIS": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Wireflows & Annotation",
+      "lore": "A wireframe without annotation is a picture. A wireframe with behaviour notes is a spec. The difference is whether the developer builds your design or their guess at your design — and the implementing developer's question count is the honest measure.",
+      "theory": [
+        "Wireflows",
+        "Annotation standards",
+        "Behaviour notes",
+        "Wireframe-as-spec",
+        "Communicating with developers through wireframes"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Annotated Signup",
+          "brief": "A fully annotated wireflow of a signup + onboarding sequence.",
+          "deliverable": "Wireflow with behaviour annotations.",
+          "acceptance_criteria": [
+            "Every interactive element's behaviour is specified",
+            "Error and loading behaviour annotated",
+            "A developer could build from it without asking questions"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "INT": 2, "COM": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "The Hundred Frames (Sprint Chain)",
+      "lore": "The Arc 5 boss demands one hundred wireframes. They are forged here — twenty per sprint, five domains, no shortcuts. Quantity is the training method; quality is the exhaust. The Critic samples five frames per sprint and judges the forging.",
+      "theory": [],
+      "examples": [],
+      "quests": [
+        {
+          "type": "sprint",
+          "name": "Wireframe Sprint 1/5: List ↔ Detail",
+          "brief": "20 wireframes: list ↔ detail patterns (tables, cards, master-detail, drill-down). The Critic reviews a 5-frame sample.",
+          "deliverable": "20 frames, 5-frame sample flagged for review.",
+          "acceptance_criteria": [
+            "20 distinct frames",
+            "Hierarchy legible without color",
+            "Sampled frames survive the question 'what is the user doing here?'"
+          ],
+          "est_minutes": 240,
+          "xp": 80,
+          "stat_weights": { "INT": 2, "ARC": 1 },
+          "critic_review": true
+        },
+        {
+          "type": "sprint",
+          "name": "Wireframe Sprint 2/5: Forms & Input",
+          "brief": "20 wireframes: forms & input (multi-step, inline edit, validation states, complex pickers). The Critic reviews a 5-frame sample.",
+          "deliverable": "20 frames, 5-frame sample flagged for review.",
+          "acceptance_criteria": [
+            "20 distinct frames",
+            "Hierarchy legible without color",
+            "Sampled frames survive the question 'what is the user doing here?'"
+          ],
+          "est_minutes": 240,
+          "xp": 80,
+          "stat_weights": { "INT": 2, "ARC": 1 },
+          "critic_review": true
+        },
+        {
+          "type": "sprint",
+          "name": "Wireframe Sprint 3/5: Dashboards & Data",
+          "brief": "20 wireframes: dashboards & data (KPIs, charts-in-context, filters, drill-in). The Critic reviews a 5-frame sample.",
+          "deliverable": "20 frames, 5-frame sample flagged for review.",
+          "acceptance_criteria": [
+            "20 distinct frames",
+            "Hierarchy legible without color",
+            "Sampled frames survive the question 'what is the user doing here?'"
+          ],
+          "est_minutes": 240,
+          "xp": 80,
+          "stat_weights": { "INT": 2, "ARC": 1 },
+          "critic_review": true
+        },
+        {
+          "type": "sprint",
+          "name": "Wireframe Sprint 4/5: Onboarding & Empty States",
+          "brief": "20 wireframes: onboarding & empty states (first-run, progressive setup, zero-data). The Critic reviews a 5-frame sample.",
+          "deliverable": "20 frames, 5-frame sample flagged for review.",
+          "acceptance_criteria": [
+            "20 distinct frames",
+            "Hierarchy legible without color",
+            "Sampled frames survive the question 'what is the user doing here?'"
+          ],
+          "est_minutes": 240,
+          "xp": 80,
+          "stat_weights": { "INT": 2, "ARC": 1 },
+          "critic_review": true
+        },
+        {
+          "type": "sprint",
+          "name": "Wireframe Sprint 5/5: Settings, Admin & Permissions",
+          "brief": "20 wireframes: settings, admin & permissions surfaces. The Critic reviews a 5-frame sample.",
+          "deliverable": "20 frames, 5-frame sample flagged for review.",
+          "acceptance_criteria": [
+            "20 distinct frames",
+            "Hierarchy legible without color",
+            "Sampled frames survive the question 'what is the user doing here?'"
+          ],
+          "est_minutes": 240,
+          "xp": 80,
+          "stat_weights": { "INT": 2, "ARC": 1 },
+          "critic_review": true
+        },
+        {
+          "type": "mini_boss",
+          "name": "The Hourglass",
+          "brief": "Timed: one hour, one brief (seeded in seed/scenarios/hourglass-brief.md — unseen until start), produce the complete wireflow. No cleanup allowed.",
+          "deliverable": "Whatever exists at 60 minutes.",
+          "acceptance_criteria": [
+            "Core flow complete",
+            "Hierarchy sound under time pressure",
+            "Rationale honestly names what was sacrificed and why that was the right sacrifice"
+          ],
+          "est_minutes": 60,
+          "xp": 200,
+          "stat_weights": { "INT": 3, "ARC": 1 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "The Hundred",
+    "brief": "Curate your 100 wireframes: select the best 20, sequence them as a portfolio of structural thinking, and defend the selection.",
+    "deliverable": "Curated 20 + written rationale (what each demonstrates, what the other 80 taught you).",
+    "acceptance_criteria": [
+      "Selection shows range across all five sprint domains",
+      "Rationale demonstrates pattern extraction, not description",
+      "Three named patterns enter the Shadow Army as artifacts"
+    ],
+    "est_minutes": 180,
+    "xp": 500,
+    "stat_weights": { "INT": 3, "ARC": 3 },
+    "rationale_required": true
+  }
+}

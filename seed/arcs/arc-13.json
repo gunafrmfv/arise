@@ -1,0 +1,138 @@
+{
+  "arc": 13,
+  "name": "Marketing Design",
+  "purpose": "Design that converts — funnels, landing pages, copy, and pricing, tested against 'what does this earn?'",
+  "stats": ["VIS", "STG"],
+  "episodes": [
+    {
+      "name": "Conversion Fundamentals",
+      "lore": "Conversion is an equation: motivation minus friction, weighted by trust. Most redesigns just move the furniture. The LIFT lens makes friction visible — and reveals the rare places where friction is doing honest work, qualifying the visitor before they waste everyone's time.",
+      "theory": [
+        "Funnels & drop-off analysis",
+        "Friction vs motivation",
+        "LIFT model",
+        "Clarity over cleverness",
+        "Trust & risk reversal"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "reverse_engineering",
+          "name": "The Funnel Audit",
+          "brief": "Full funnel audit of one SaaS website: landing → signup → activation.",
+          "deliverable": "Annotated funnel with friction inventory and severity.",
+          "acceptance_criteria": [
+            "Friction points tied to LIFT factors",
+            "At least one point where friction is GOOD (qualification) identified",
+            "Top three fixes ranked by expected impact"
+          ],
+          "est_minutes": 120,
+          "xp": 100,
+          "stat_weights": { "STG": 2, "VIS": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Landing Pages",
+      "lore": "High-converting pages rhyme across industries because the reader's questions arrive in the same order everywhere: what is this, is it for me, can I trust you, what now. Learn which patterns are physics and which are fashion.",
+      "theory": [
+        "Hero patterns",
+        "Copy hierarchy (headline → subhead → proof → CTA)",
+        "Social proof placement",
+        "Pricing page patterns",
+        "CTA design"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "reverse_engineering",
+          "name": "Five-Page Teardown",
+          "brief": "Teardown of five high-converting landing pages across different industries.",
+          "deliverable": "Pattern extraction document: what repeats, what's contextual.",
+          "acceptance_criteria": [
+            "Patterns separated from context-dependent choices",
+            "Copy hierarchy mapped per page",
+            "≥5 reusable patterns enter the Shadow Army"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "VIS": 2, "STG": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Storytelling & Copy",
+      "lore": "Design and copy are one discipline wearing two badges. 'Powerful. Seamless. Intuitive.' is not a benefit — it is three adjectives avoiding a claim. Every section must answer the reader's next question, in the order they actually ask them, objections included.",
+      "theory": [
+        "Narrative structure for products",
+        "Features vs benefits vs outcomes",
+        "Headline formulas (and when to break them)",
+        "Objection handling in copy"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Copy Rewrite",
+          "brief": "Rewrite the full copy of one landing page (your portfolio's home is a legitimate target).",
+          "deliverable": "Before/after copy doc with per-section rationale.",
+          "acceptance_criteria": [
+            "Every section answers a reader question in sequence",
+            "Benefits concrete, not adjectival",
+            "Objections pre-empted where they actually occur in the scroll"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "COM": 2, "STG": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "SEO & Email Surfaces",
+      "lore": "The pricing page is where every earlier promise gets invoiced. Tier structure is choice architecture — guide honestly or corrode trust at the exact moment money changes hands. And the FAQ is not filler: it is where the three deal-killing objections go to die.",
+      "theory": [
+        "On-page SEO for designers",
+        "Page speed & Core Web Vitals awareness",
+        "Email design constraints",
+        "Sequence thinking"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "mini_boss",
+          "name": "The Toll Gate",
+          "brief": "Design a complete pricing page for the example design studio's productized offering (or the example localization app).",
+          "deliverable": "Pricing page design + pricing psychology rationale.",
+          "acceptance_criteria": [
+            "Tier structure guides toward the intended choice honestly",
+            "Every element earns scroll depth",
+            "FAQ handles the three objections that actually kill deals"
+          ],
+          "est_minutes": 180,
+          "xp": 200,
+          "stat_weights": { "VIS": 3, "STG": 2 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "The Conversion",
+    "brief": "Increase a real page's conversion: redesign your portfolio home (or a live client page) with hypothesis-driven changes and a measurement plan.",
+    "deliverable": "Diagnosis → hypotheses → redesigned page (shipped, if it's yours) → measurement plan with baseline.",
+    "acceptance_criteria": [
+      "Every change traces to a hypothesis, every hypothesis to a diagnosed cause",
+      "The page ships live where possible",
+      "Measurement plan defines success windows and numbers in advance",
+      "Aesthetics serve conversion — the Critic will test each element against 'what does this earn?'"
+    ],
+    "est_minutes": 240,
+    "xp": 500,
+    "stat_weights": { "VIS": 3, "STG": 3 },
+    "rationale_required": true
+  }
+}

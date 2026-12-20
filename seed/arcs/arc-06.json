@@ -1,0 +1,166 @@
+{
+  "arc": 6,
+  "name": "Interaction Design",
+  "purpose": "How things respond, not just how they look. Principles over taste, specs over vibes.",
+  "stats": ["INT"],
+  "episodes": [
+    {
+      "name": "Principles",
+      "lore": "Taste says 'this feels nice.' Principle says 'the feedback arrives within 100ms, the affordance is visible before the hover, and Fitts's Law explains why the target placement is wrong.' The Critic accepts arguments, not preferences — and so should you.",
+      "theory": [
+        "Feedback & feedforward",
+        "Affordances & signifiers",
+        "Mapping & constraints",
+        "Response-time thresholds (0.1s / 1s / 10s)",
+        "Fitts's Law"
+      ],
+      "examples": ["iOS rubber-banding", "Linear's command palette"],
+      "quests": [
+        {
+          "type": "reverse_engineering",
+          "name": "Three-App Interaction Critique",
+          "brief": "Interaction critique of three apps: one excellent, one average, one poor — argued through principles, not taste.",
+          "deliverable": "Comparative critique with annotated recordings or screenshots.",
+          "acceptance_criteria": [
+            "Every judgment cites a principle",
+            "The 'excellent' pick includes one flaw",
+            "The 'poor' pick includes one thing it gets right"
+          ],
+          "est_minutes": 120,
+          "xp": 100,
+          "stat_weights": { "INT": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Micro-interactions",
+      "lore": "A button is not a rectangle; it is a conversation with eleven states. Micro-interactions are where products feel crafted or cheap — and the difference is written in milliseconds and state tables, not inspiration.",
+      "theory": [
+        "Trigger–rules–feedback–loops (Saffer)",
+        "Hover/focus/pressed/disabled states",
+        "Loading strategies: spinners vs skeletons vs optimistic UI",
+        "Perceived performance"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Five Component Specs",
+          "brief": "Full micro-interaction specs for five components (button, toggle, form field, file upload, notification toast).",
+          "deliverable": "Spec sheet per component: all states, transitions, timing.",
+          "acceptance_criteria": [
+            "No state missing (including disabled + error + loading per component)",
+            "Timing values stated in ms with rationale",
+            "Optimistic UI applied where it belongs and refused where it doesn't"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "INT": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Motion Principles (applied)",
+      "lore": "Motion is language. Ease-out says 'arriving,' ease-in says 'leaving,' spring says 'alive.' Use the wrong word and the interface mumbles. Every duration is a claim about importance — make the claims on purpose.",
+      "theory": [
+        "Easing families and what they communicate",
+        "Duration scales",
+        "Choreography & stagger",
+        "Animation hierarchy",
+        "Motion with purpose vs decoration"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Three Motion Moments",
+          "brief": "Motion spec for three moments: modal open/close, toast lifecycle, page transition.",
+          "deliverable": "Spec with easing curves, durations, choreography notes + Figma prototype.",
+          "acceptance_criteria": [
+            "Easing choices justified by meaning, not habit",
+            "Durations within credible ranges",
+            "Reduced-motion alternative specified"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "INT": 2, "VIS": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Gestures & Input",
+      "lore": "The keyboard user is your most efficient user and your most abandoned one. Design keyboard-first and the logic gets honest: every action needs a name, an order, a path. Then touch gets rethought, not decorated with bigger buttons.",
+      "theory": [
+        "Touch target standards",
+        "Gesture vocabulary & discoverability",
+        "Keyboard navigation & focus order",
+        "Input method switching"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Keyboard-First Triage",
+          "brief": "Design one complete flow keyboard-first (a task triage screen), then adapt to touch.",
+          "deliverable": "Keyboard map + focus order spec + touch adaptation notes.",
+          "acceptance_criteria": [
+            "Every action reachable by keyboard",
+            "Focus order matches visual logic",
+            "Touch version doesn't just add buttons — it rethinks"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "INT": 2, "ARC": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "System Feedback & Delight",
+      "lore": "Every notification spends the user's attention; every confirmation dialog spends their trust in your judgment. Interrupt only when the cost is earned, confirm only what undo cannot save, and let delight arrive quietly — in the craft, not the confetti.",
+      "theory": [
+        "Notification design & interruption cost",
+        "Confirmation patterns (when to confirm vs undo)",
+        "Error message craft",
+        "Delight without noise"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "mini_boss",
+          "name": "The Board",
+          "brief": "Complete interaction spec for a Kanban board: drag, drop, edge-scroll, multi-select, keyboard alternative, undo, conflict (two edits at once). Approach it as a production-grade planning tool — the Critic expects mastery, not memory.",
+          "deliverable": "Full interaction spec + prototype of the drag-drop core.",
+          "acceptance_criteria": [
+            "Drag states fully enumerated (lift, hover-over-column, invalid target, drop, cancel)",
+            "Keyboard path achieves everything drag does",
+            "Conflict resolution designed, not ignored"
+          ],
+          "est_minutes": 210,
+          "xp": 200,
+          "stat_weights": { "INT": 4, "ARC": 1 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "The Sound of Spotify",
+    "brief": "Select the eight interactions that define Spotify's core experience and redesign every one of them.",
+    "deliverable": "Per interaction: current-state analysis → redesigned spec → prototype of the three most complex.",
+    "acceptance_criteria": [
+      "The eight chosen genuinely define the product (defended)",
+      "Each redesign solves a named problem, not a preference",
+      "Specs are implementation-ready",
+      "One redesign is honestly marked 'riskiest' with the test that would validate it"
+    ],
+    "est_minutes": 240,
+    "xp": 500,
+    "stat_weights": { "INT": 5 },
+    "rationale_required": true
+  }
+}

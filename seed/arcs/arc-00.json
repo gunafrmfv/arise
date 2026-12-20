@@ -1,0 +1,198 @@
+{
+  "arc": 0,
+  "name": "The Awakening",
+  "purpose": "Stop thinking like someone using Figma; start thinking like someone solving product problems.",
+  "stats": ["STG"],
+  "episodes": [
+    {
+      "name": "What is UX?",
+      "lore": "Every craft begins with a definition the world keeps getting wrong. Most people think UX is screens. It is not. It is the distance between what a person is trying to do and what the world lets them do — and the discipline of closing that distance on purpose. Until you can explain that without pictures, you do not yet own the craft.",
+      "theory": [
+        "UX vs UI vs Product Design",
+        "Human-centred design",
+        "Usability vs utility",
+        "Norman's definition of UX",
+        "The Five Planes (Garrett)"
+      ],
+      "examples": ["Airbnb search", "Google Docs sharing flow"],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Define UX for a Non-Designer",
+          "brief": "Define UX for a non-designer with zero tools jargon.",
+          "deliverable": "One page, plain language.",
+          "acceptance_criteria": [
+            "No tool names anywhere",
+            "A non-designer could repeat it back",
+            "Includes one concrete everyday example"
+          ],
+          "est_minutes": 90,
+          "xp": 60,
+          "stat_weights": { "STG": 2 },
+          "critic_review": true
+        },
+        {
+          "type": "reverse_engineering",
+          "name": "The Experience Gap",
+          "brief": "Pick one product you used today; document the gap between what the UI shows and what the user is actually trying to do.",
+          "deliverable": "Annotated screenshots + short write-up.",
+          "acceptance_criteria": [
+            "At least three concrete gaps",
+            "Each traced to a user goal, not a visual complaint",
+            "One proposed reframe"
+          ],
+          "est_minutes": 120,
+          "xp": 100,
+          "stat_weights": { "STG": 2, "RES": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "What is a Product?",
+      "lore": "A feature is a thing that works. A product is a promise that holds. Designers who cannot tell the difference decorate features forever and wonder why nobody calls them strategic. This episode is where you stop drawing interfaces for other people's promises.",
+      "theory": [
+        "Product lifecycle",
+        "Product-market fit",
+        "Value proposition",
+        "Feature vs product",
+        "Build–Measure–Learn"
+      ],
+      "examples": ["Superhuman's PMF survey story", "Figma multiplayer as a wedge"],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Map the example planning app as a Product",
+          "brief": "Map the example planning app as a product: features → user value → business value.",
+          "deliverable": "One-page diagram.",
+          "acceptance_criteria": [
+            "Every feature connects to a user outcome and a business outcome",
+            "At least one feature honestly marked as weak-value",
+            "Readable in 60 seconds"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "STG": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "How Businesses Make Money",
+      "lore": "Design that cannot speak revenue gets seated at the kids' table. The System does not train decorators. Understand where the money enters, where it leaks, and where a pixel decision moves either number — and you become someone the business cannot afford to ignore.",
+      "theory": [
+        "SaaS business models",
+        "Pricing models",
+        "Unit economics basics",
+        "CAC / LTV",
+        "Churn & retention"
+      ],
+      "examples": ["Notion's freemium ladder", "Linear's per-seat pricing"],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Two Business Models, Dissected",
+          "brief": "Break down the business model of two SaaS tools you use; identify exactly where design decisions touch revenue.",
+          "deliverable": "Two one-pagers.",
+          "acceptance_criteria": [
+            "Revenue mechanics correctly identified",
+            "At least three design→revenue links per product",
+            "No hand-waving ('better UX = more money' is a violation)"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "STG": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "How Users Think",
+      "lore": "Users do not read. They do not explore. They pattern-match against every product they have ever used, satisfice their way to the first plausible click, and blame themselves when it fails. Watch one real human struggle for ten minutes and you will learn more than a month of theory.",
+      "theory": [
+        "Mental models",
+        "System 1 / System 2",
+        "Satisficing",
+        "Jakob's Law",
+        "Cognitive load (intro)"
+      ],
+      "examples": ["Why every e-commerce cart looks the same", "WhatsApp's zero-learning-curve design"],
+      "quests": [
+        {
+          "type": "reverse_engineering",
+          "name": "Ten Minutes of Hesitation",
+          "brief": "Watch one person (a non-designer or peer counts) use an unfamiliar app for 10 minutes; log every hesitation and the mental-model mismatch behind it.",
+          "deliverable": "Observation log + analysis.",
+          "acceptance_criteria": [
+            "At least five hesitations logged with timestamps",
+            "Each explained by a mismatch, not 'user error'",
+            "One pattern generalized across hesitations"
+          ],
+          "est_minutes": 120,
+          "xp": 100,
+          "stat_weights": { "RES": 3, "STG": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Frameworks of the Craft",
+      "lore": "Frameworks are scaffolding, not religion. The Double Diamond will not save a project that skipped discovery, and Design Thinking will not rescue a team that never talks to users. Learn when each frame fits, when it fails, and what it costs to skip a phase — using a real past project as evidence.",
+      "theory": [
+        "Double Diamond",
+        "Design Thinking",
+        "Lean UX",
+        "Systems thinking",
+        "Design's seat at the business table"
+      ],
+      "examples": ["A public government portal's design process", "IDEO shopping cart (and its criticisms)"],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Frameworks: Fit and Failure",
+          "brief": "One-page comparison: when each framework fits, and when each fails.",
+          "deliverable": "Comparison table + verdict paragraph.",
+          "acceptance_criteria": [
+            "Self-check — includes a failure mode for every framework"
+          ],
+          "est_minutes": 90,
+          "xp": 60,
+          "stat_weights": { "STG": 2 },
+          "critic_review": false
+        },
+        {
+          "type": "mini_boss",
+          "name": "The Retro-Map",
+          "brief": "Take one past or sample project and retro-map it onto the Double Diamond. Identify which diamond you skipped and what it cost the outcome.",
+          "deliverable": "Mapped diagram + honest retro write-up.",
+          "acceptance_criteria": [
+            "Real project artifacts referenced",
+            "The skipped phase named without excuse",
+            "Cost stated in outcome terms",
+            "One rule written for future projects"
+          ],
+          "est_minutes": 150,
+          "xp": 200,
+          "stat_weights": { "STG": 4 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "The Founder's Table",
+    "brief": "Prepare a 5-minute pitch explaining what UX is and why it matters commercially, addressed to a skeptical founder — without mentioning Figma, tools, or deliverables once.",
+    "deliverable": "Written script + one supporting one-pager.",
+    "acceptance_criteria": [
+      "Zero tool-talk",
+      "Business outcomes named with cause→effect",
+      "A concrete example survives the 'so what?' test on every paragraph",
+      "A founder could quote it back to their co-founder"
+    ],
+    "est_minutes": 180,
+    "xp": 500,
+    "stat_weights": { "STG": 4, "COM": 2 },
+    "rationale_required": true
+  }
+}

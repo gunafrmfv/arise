@@ -1,0 +1,140 @@
+{
+  "arc": 9,
+  "name": "Enterprise UX",
+  "purpose": "Density, data, and power users. Enterprise software is where structural skill is tested at scale.",
+  "stats": ["ARC", "COM"],
+  "episodes": [
+    {
+      "name": "Tables & Data",
+      "lore": "The data table is enterprise software's load-bearing wall. Ten thousand rows, twenty columns, filters that compose, selection that survives a page turn — this is not a component, it is a small operating system. Respect it accordingly.",
+      "theory": [
+        "Table anatomy & density modes",
+        "Sorting, filtering, column management",
+        "Bulk actions & selection models",
+        "Pagination vs infinite scroll vs virtualization",
+        "Inline editing"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Heavy Table",
+          "brief": "Design a heavy-duty data table (10k rows, 20 columns) for a real use case.",
+          "deliverable": "Table design: density modes, filtering system, bulk actions, edge states.",
+          "acceptance_criteria": [
+            "Filter model handles AND/OR without confusion",
+            "Selection survives pagination",
+            "Empty/loading/error/partial states all present"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "ARC": 3, "INT": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Dashboards & Reports",
+      "lore": "A dashboard that only displays numbers is a wall of anxiety. Status → Explanation → Analysis → Action: every widget must answer 'so what should I do?' or surrender its pixels. Turn that instinct into a repeatable framework others can use.",
+      "theory": [
+        "Dashboard types (operational/analytical/strategic)",
+        "KPI display & context",
+        "Drill-down architecture",
+        "Report builders",
+        "Empty and stale-data states"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Dashboard Philosophy",
+          "brief": "Redesign a cluttered analytics dashboard using the Status→Explanation→Analysis→Action framework — formalize it so others can apply it.",
+          "deliverable": "Redesigned dashboard + the philosophy written as a reusable framework.",
+          "acceptance_criteria": [
+            "Every widget answers 'so what should I do?'",
+            "Drill-down paths designed, not implied",
+            "The framework doc is product-agnostic and enters the Shadow Army"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "ARC": 2, "VIS": 1, "STG": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Forms & Settings",
+      "lore": "Nobody wakes up wanting to fill a 40-field form — but somebody has to, today, for their job. Chunk by the user's mental model, never the database schema; guard their progress like it's your own unsaved work, because to them it is.",
+      "theory": [
+        "Complex form strategy (chunking, progressive disclosure)",
+        "Multi-step vs single-page",
+        "Validation timing & recovery",
+        "Settings IA",
+        "Dangerous actions"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Humane Form",
+          "brief": "Take a brutal 40-field form (seeded: seed/scenarios/vendor-onboarding-form.md — enterprise vendor onboarding) and make it humane.",
+          "deliverable": "Redesigned form flow with validation and save-state behaviour.",
+          "acceptance_criteria": [
+            "Chunking follows the user's mental model, not the database schema",
+            "Progress is never lost (spec how)",
+            "Validation timing is per-field-type deliberate"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "ARC": 2, "INT": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Permissions, Admin & Search",
+      "lore": "Admin panels are where trust is administered: who gets in, who gets shut out, and who can see what happened at 2 a.m. Dangerous actions deserve proportionate friction — not more, not less — and the audit log must answer its one question at a glance.",
+      "theory": [
+        "Admin panel patterns",
+        "Roles & permissions UI",
+        "Audit logs",
+        "Notification centers & preferences",
+        "Enterprise search & filtering"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "mini_boss",
+          "name": "The Control Room",
+          "brief": "Design a user-management admin panel: invite, roles, deactivation, audit log, bulk operations.",
+          "deliverable": "Complete admin panel design + permission edge-case rulings.",
+          "acceptance_criteria": [
+            "Builds on Arc 4's RBAC matrix work",
+            "Dangerous actions have proportionate friction",
+            "Audit log answers 'who did what when' in one glance"
+          ],
+          "est_minutes": 210,
+          "xp": 200,
+          "stat_weights": { "ARC": 4, "COM": 1 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "The Citadel",
+    "brief": "Design a CRM. Core object model, six key screens, and the workflows connecting them.",
+    "deliverable": "Object model (contacts/companies/deals/activities) + six screens (pipeline, record detail, table view, dashboard, admin, search) + two end-to-end workflows.",
+    "acceptance_criteria": [
+      "Object model is coherent and every screen derives from it",
+      "Pipeline and table demonstrate Arc 9 mastery",
+      "The two workflows cross multiple screens without dead ends",
+      "Consistent with a token/component discipline (Arc 8 system reused = bonus stat points)"
+    ],
+    "est_minutes": 300,
+    "xp": 500,
+    "stat_weights": { "ARC": 4, "COM": 2 },
+    "rationale_required": true
+  }
+}

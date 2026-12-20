@@ -1,0 +1,196 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:../data/arise.db"
+}
+
+model Player {
+  id        Int      @id @default(autoincrement())
+  name      String
+  level     Int      @default(1)
+  xp        Int      @default(0) // total lifetime XP
+  levelXp   Int      @default(0) // XP progress within current level
+  rank      String   @default("E") // E, D, C, B, A, S, NATIONAL, MONARCH_CANDIDATE, SHADOW_MONARCH
+  title     String   @default("Novice")
+  createdAt DateTime @default(now())
+}
+
+model Setting {
+  key   String @id
+  value String
+}
+
+model Arc {
+  id       Int       @id @default(autoincrement())
+  number   Int       @unique
+  name     String
+  purpose  String
+  stats    String // JSON array of stat codes
+  status   String    @default("LOCKED") // LOCKED | ACTIVE | CLEARED
+  episodes Episode[]
+  quests   Quest[]
+}
+
+model Episode {
+  id                 Int          @id @default(autoincrement())
+  arcId              Int
+  arc                Arc          @relation(fields: [arcId], references: [id])
+  order              Int
+  name               String
+  lore               String       @default("")
+  examples           String       @default("[]") // JSON array of titles
+  status             String       @default("LOCKED") // LOCKED | ACTIVE | CLEARED
+  reflectionDone     Boolean      @default(false)
+  knowledgeCheckDone Boolean      @default(false)
+  knowledgeCheckText String       @default("")
+  theoryItems        TheoryItem[]
+  quests             Quest[]
+}
+
+model TheoryItem {
+  id        Int     @id @default(autoincrement())
+  episodeId Int
+  episode   Episode @relation(fields: [episodeId], references: [id])
+  title     String
+  checked   Boolean @default(false)
+  note      String  @default("")
+}
+
+model Quest {
+  id           Int          @id @default(autoincrement())
+  episodeId    Int?
+  episode      Episode?     @relation(fields: [episodeId], references: [id])
+  arcId        Int
+  arc          Arc          @relation(fields: [arcId], references: [id])
+  order        Int          @default(0)
+  type         String // PRACTICE | REVERSE_ENG | MINI_BOSS | BOSS | RANKUP | SIDE
+  name         String
+  brief        String
+  deliverable  String       @default("")
+  criteria     String       @default("[]") // JSON array
+  estMinutes   Int          @default(120)
+  xp           Int          @default(50)
+  statWeights  String       @default("{}") // JSON object
+  criticReview Boolean      @default(true)
+  status       String       @default("LOCKED") // LOCKED | AVAILABLE | IN_PROGRESS | SUBMITTED | CLEARED
+  clearedAt    DateTime?
+  submissions  Submission[]
+}
+
+model Submission {
+  id              Int            @id @default(autoincrement())
+  questId         Int?
+  quest           Quest?         @relation(fields: [questId], references: [id])
+  gateObjectiveId Int?
+  gateObjective   GateObjective? @relation(fields: [gateObjectiveId], references: [id])
+  attempt         Int            @default(1)
+  rationaleMd     String         @default("")
+  figmaUrl        String         @default("")
+  files           String         @default("[]") // JSON array of stored file paths
+  createdAt       DateTime       @default(now())
+  review          CriticReview?
+}
+
+model CriticReview {
+  id           Int        @id @default(autoincrement())
+  submissionId Int        @unique
+  submission   Submission @relation(fields: [submissionId], references: [id])
+  verdict      String // APPROVED | REVISION_REQUIRED | REJECTED
+  overallScore Int
+  payload      String // full JSON verdict
+  tokensUsed   Int        @default(0)
+  createdAt    DateTime   @default(now())
+}
+
+model StatValue {
+  stat  String @id // RES | ARC | INT | VIS | STG | COM
+  value Float  @default(0)
+}
+
+model XpEvent {
+  id         Int      @id @default(autoincrement())
+  source     String // QUEST | KNOWLEDGE_CHECK | MINI_BOSS | BOSS | RANKUP | GATE_OBJECTIVE | GATE_CLEAR | SIDE_QUEST | ARTIFACT | ACHIEVEMENT | SYSTEM_PENALTY
+  refId      Int?
+  label      String   @default("")
+  baseXp     Int
+  multiplier Float    @default(1)
+  amount     Int // signed; negative for penalties
+  createdAt  DateTime @default(now())
+}
+
+model DailyLog {
+  date          String  @id // YYYY-MM-DD
+  active        Boolean @default(false)
+  reason        String  @default("")
+  graceConsumed Boolean @default(false)
+  penaltyXp     Int     @default(0)
+}
+
+model Gate {
+  id          Int             @id @default(autoincrement())
+  name        String
+  client      String
+  rank        String // E | D | C | B | A
+  description String          @default("")
+  deadline    DateTime?
+  status      String          @default("OPEN") // OPEN | IN_PROGRESS | CLEARED | ABANDONED
+  summaryMd   String          @default("")
+  createdAt   DateTime        @default(now())
+  clearedAt   DateTime?
+  objectives  GateObjective[]
+}
+
+model GateObjective {
+  id          Int          @id @default(autoincrement())
+  gateId      Int
+  gate        Gate         @relation(fields: [gateId], references: [id])
+  name        String
+  status      String       @default("PENDING") // PENDING | DONE
+  estMinutes  Int          @default(120)
+  submissions Submission[]
+}
+
+model Artifact {
+  id         Int      @id @default(autoincrement())
+  name       String
+  type       String // DESIGN_SYSTEM | COMPONENT_LIB | IA_PATTERN | FLOW_TEMPLATE | PROPOSAL | CHECKLIST | OTHER
+  sourceType String // QUEST | BOSS | GATE
+  sourceId   Int?
+  url        String   @default("")
+  filePath   String   @default("")
+  tags       String   @default("[]")
+  createdAt  DateTime @default(now())
+}
+
+model CodexEntry {
+  id        Int      @id @default(autoincrement())
+  title     String
+  bodyMd    String   @default("")
+  tags      String   @default("[]")
+  questId   Int?
+  episodeId Int?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Achievement {
+  id          Int       @id @default(autoincrement())
+  code        String    @unique
+  name        String
+  description String
+  hint        String    @default("")
+  xp          Int       @default(25)
+  unlockedAt  DateTime?
+}
+
+model SystemNotification {
+  id        Int      @id @default(autoincrement())
+  kind      String // NOTIFICATION | QUEST_COMPLETE | RANK_UP | ACHIEVEMENT | GATE | PENALTY
+  title     String
+  body      String   @default("")
+  seen      Boolean  @default(false)
+  createdAt DateTime @default(now())
+}

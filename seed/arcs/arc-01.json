@@ -1,0 +1,197 @@
+{
+  "arc": 1,
+  "name": "Understanding Problems",
+  "purpose": "Never jump into designing. This is where most designers fail.",
+  "stats": ["RES", "STG"],
+  "episodes": [
+    {
+      "name": "Problem Framing",
+      "lore": "Clients bring you symptoms wearing the costume of problems. The frame you choose decides everything downstream — a badly framed problem produces beautifully wrong solutions. The Hunter who attacks the first monster they see dies in the second dungeon.",
+      "theory": [
+        "Problem statements",
+        "Problem space vs solution space",
+        "How Might We",
+        "Framing effects",
+        "Reframing techniques"
+      ],
+      "examples": ["Instagram emerging from Burbn", "Slack pivoting out of a game studio"],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Ten Problem Statements",
+          "brief": "Write 10 problem statements across 5 products (2 each: one shallow, one properly framed) to feel the difference.",
+          "deliverable": "The 10 statements, pairs contrasted.",
+          "acceptance_criteria": [
+            "Framed versions name user, context, and struggle",
+            "None contain an embedded solution",
+            "Contrast per pair explained in one line"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "STG": 2, "RES": 1 },
+          "critic_review": true
+        },
+        {
+          "type": "reverse_engineering",
+          "name": "The Angry Reviews",
+          "brief": "Take a public thread of angry app reviews; extract the real underlying problem the complaints are symptoms of.",
+          "deliverable": "Symptom→problem analysis.",
+          "acceptance_criteria": [
+            "At least 15 reviews clustered",
+            "Symptoms separated from causes",
+            "One root problem statement defended with evidence"
+          ],
+          "est_minutes": 120,
+          "xp": 100,
+          "stat_weights": { "RES": 2, "STG": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Root Cause Analysis",
+      "lore": "Five honest whys will take you somewhere uncomfortable — usually past the UI, past the feature, into how the business actually works. Lazy whys stop at 'users are lazy.' The System does not accept lazy whys.",
+      "theory": [
+        "5 Whys",
+        "Fishbone / Ishikawa diagrams",
+        "Symptoms vs causes",
+        "Causal chains",
+        "Contributing vs root causes"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Three Chains Deep",
+          "brief": "Run 5 Whys on three real product complaints (from the review thread or a past or sample project).",
+          "deliverable": "Three completed 5-Whys chains + fishbone for the richest one.",
+          "acceptance_criteria": [
+            "No chain stops at a lazy 'why' (e.g., 'because users are lazy')",
+            "Each chain ends at something actionable",
+            "Fishbone covers ≥4 cause categories"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "RES": 2, "STG": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Jobs To Be Done",
+      "lore": "Nobody wants a translation tool. They want the email sent, the deal closed, the embarrassment avoided. The job is stable; the tools are disposable. Learn to see the job and you stop competing on features.",
+      "theory": [
+        "JTBD theory",
+        "Jobs vs tasks",
+        "Forces of Progress (push/pull/anxiety/habit)",
+        "The milkshake study",
+        "Job stories vs user stories"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Ten Job Stories for the example planning app",
+          "brief": "Write 10 job stories for the example planning app's users (using real or sample user context — now formalize them).",
+          "deliverable": "10 job stories + forces diagram for the two most important.",
+          "acceptance_criteria": [
+            "Correct job-story format (situation/motivation/outcome)",
+            "Jobs are solution-agnostic",
+            "Forces diagrams include anxiety and habit forces, not just push/pull"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "RES": 2, "STG": 2 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Assumptions & Hypotheses",
+      "lore": "Every product plan is a stack of assumptions wearing a roadmap costume. The dangerous ones are the load-bearing assumptions nobody wrote down. Map them, rank them by risk, and test the cheapest way you can — before the market tests them for you.",
+      "theory": [
+        "Assumption mapping",
+        "Riskiest Assumption Test",
+        "Hypothesis format",
+        "Evidence strength ladder",
+        "Validation methods overview"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The example localization app Assumption Map",
+          "brief": "Build a full assumption map for the example localization app; convert the five riskiest into testable hypotheses.",
+          "deliverable": "Assumption map (importance × evidence) + 5 hypotheses with proposed validation method each.",
+          "acceptance_criteria": [
+            "≥20 assumptions mapped",
+            "Riskiest quadrant correctly identified",
+            "Every hypothesis is falsifiable and names its cheapest test"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "RES": 3, "STG": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Metrics, Trade-offs & Decisions",
+      "lore": "A metric without a counter-metric is a wish with a dashboard. Every decision trades something away; seniors are the ones who can say what, out loud, before it happens.",
+      "theory": [
+        "Success metrics",
+        "Leading vs lagging indicators",
+        "Counter-metrics",
+        "Decision matrices",
+        "Trade-off analysis",
+        "Common reasoning fallacies"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Metrics Postmortem",
+          "brief": "For three features you have designed or studied, define the metric that would have proven success, its counter-metric, and how long you'd wait.",
+          "deliverable": "Metrics table.",
+          "acceptance_criteria": ["Self-check — every metric has a counter-metric"],
+          "est_minutes": 90,
+          "xp": 60,
+          "stat_weights": { "STG": 2 },
+          "critic_review": false
+        },
+        {
+          "type": "mini_boss",
+          "name": "The Feature Request",
+          "brief": "A client demands: 'Add a dashboard, our users are asking for it.' Produce the decision document a senior designer would write before agreeing.",
+          "deliverable": "Decision doc (real problem investigation, assumptions, options considered, recommendation, success metric).",
+          "acceptance_criteria": [
+            "The request is interrogated, not accepted",
+            "≥3 options including 'don't build it'",
+            "Recommendation follows from evidence, not preference",
+            "One page, client-readable"
+          ],
+          "est_minutes": 180,
+          "xp": 200,
+          "stat_weights": { "STG": 3, "RES": 2, "COM": 1 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "The Bleeding App",
+    "brief": "You're handed an app losing 60% of users in week one (the Critic will play the founder; the scenario pack in seed/scenarios/bleeding-app.md contains metrics, reviews, and a feature list). Find the real problem. You are forbidden from critiquing the UI.",
+    "deliverable": "Investigation plan + problem diagnosis + assumption map + the three questions you'd answer next, with methods.",
+    "acceptance_criteria": [
+      "Diagnosis grounded in the scenario evidence, not speculation",
+      "UI-level observations only appear as symptoms",
+      "Root problem framed solution-free",
+      "Investigation plan is sequenced and costed in days"
+    ],
+    "est_minutes": 180,
+    "xp": 500,
+    "stat_weights": { "RES": 3, "STG": 3 },
+    "rationale_required": true
+  }
+}

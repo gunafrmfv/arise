@@ -1,0 +1,19 @@
+[
+  { "code": "first_quest", "name": "First Blood", "description": "Cleared your first quest.", "hint": "Every journey begins with one cleared quest.", "xp": 25 },
+  { "code": "first_critic_approval_first_try", "name": "Flawless Entry", "description": "First Critic approval on a first attempt.", "hint": "Impress VEX on the first try.", "xp": 50 },
+  { "code": "survived_boss_rejection", "name": "Stood Back Up", "description": "Survived a Boss rejection and cleared it.", "hint": "Fall to a Boss. Return. Win.", "xp": 100 },
+  { "code": "first_boss_clear", "name": "Boss Slayer", "description": "Cleared your first Arc Boss Battle.", "hint": "Defeat what guards the end of an Arc.", "xp": 75 },
+  { "code": "first_rank_up", "name": "Awakened", "description": "Achieved your first rank-up.", "hint": "Prove you are more than E-Rank.", "xp": 100 },
+  { "code": "streak_7", "name": "Seven Days Burning", "description": "7-day active streak.", "hint": "One week without breaking.", "xp": 25 },
+  { "code": "streak_30", "name": "The Habit Forged", "description": "30-day active streak.", "hint": "A month of showing up.", "xp": 50 },
+  { "code": "streak_100", "name": "Relentless", "description": "100-day active streak.", "hint": "One hundred days. No excuses.", "xp": 100 },
+  { "code": "first_gate_cleared", "name": "Gate Breaker", "description": "Cleared your first Gate (real client work).", "hint": "Real work. Real client. Cleared.", "xp": 50 },
+  { "code": "first_a_rank_gate", "name": "Red Gate Survivor", "description": "Cleared an A-rank Gate.", "hint": "The biggest engagements leave marks.", "xp": 100 },
+  { "code": "first_artifact", "name": "First Shadow", "description": "Extracted your first artifact into the Shadow Army.", "hint": "Arise.", "xp": 25 },
+  { "code": "shadow_army_10", "name": "Platoon", "description": "10 artifacts in the Shadow Army.", "hint": "An army grows one soldier at a time.", "xp": 50 },
+  { "code": "codex_10", "name": "Scribe", "description": "Codex reached 10 entries.", "hint": "Write what you learn.", "xp": 25 },
+  { "code": "codex_50", "name": "Archivist", "description": "Codex reached 50 entries.", "hint": "Fifty lessons committed to memory.", "xp": 75 },
+  { "code": "all_stats_40", "name": "No Weakness Detected", "description": "All six stats above 40.", "hint": "Erase every weakness.", "xp": 100 },
+  { "code": "wireframes_100", "name": "100 Wireframes Forged", "description": "Completed all ten wireframe sprints.", "hint": "The forge only counts finished blades.", "xp": 100 },
+  { "code": "side_quest_10", "name": "Wanderer", "description": "Completed 10 side quests.", "hint": "The small hunts sharpen the eye.", "xp": 25 }
+]

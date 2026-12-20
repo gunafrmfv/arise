@@ -1,0 +1,168 @@
+{
+  "arc": 7,
+  "name": "Visual Design",
+  "purpose": "Craft at the pixel level: type, grid, colour, hierarchy — judged at 100% zoom against the best in the world.",
+  "stats": ["VIS"],
+  "episodes": [
+    {
+      "name": "Typography",
+      "lore": "Strip away colour, imagery, and decoration, and typography is what remains — which is to say, almost everything. If a screen cannot hold hierarchy in a single typeface and three greys, no palette will save it.",
+      "theory": [
+        "Type anatomy & classification",
+        "Pairing logic",
+        "Type scales (modular)",
+        "Line-height, measure, rhythm",
+        "Hierarchy through type alone"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Type Only",
+          "brief": "Design one dense app screen (an article + comments page) using typography only — one typeface family, no colour beyond black/white/one grey.",
+          "deliverable": "The screen + type spec (scale, weights, spacing).",
+          "acceptance_criteria": [
+            "Hierarchy fully legible without colour",
+            "Scale is systematic, not eyeballed",
+            "Measure and line-height within craft norms and justified"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "VIS": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Grids & Spacing",
+      "lore": "The grid is invisible until it's missing. Spacing is a system or it is noise — and the eye can tell the difference even when the mind cannot name it. Optical alignment beats mathematical when the two disagree; knowing when is the craft.",
+      "theory": [
+        "8pt systems",
+        "Column grids & breakpoints",
+        "Spacing tokens",
+        "Optical alignment vs mathematical",
+        "Whitespace as material"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Grid Rebuild",
+          "brief": "Take one visually messy screen (seeded or found) and rebuild it on a strict grid and spacing system.",
+          "deliverable": "Before/after + the grid/spacing spec.",
+          "acceptance_criteria": [
+            "Every spacing value on-system",
+            "Optical corrections applied and flagged",
+            "The 'after' is denser OR calmer by stated intent, not accident"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "VIS": 2, "ARC": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Colour & Contrast",
+      "lore": "A product palette is not a mood board; it is a functional system with jobs — state, semantics, elevation, focus. Dark mode built by inversion is dark mode built wrong. Construct it, audit it, and make the rebrand survivable.",
+      "theory": [
+        "Colour systems for product (functional palettes)",
+        "Semantic colour",
+        "Contrast ratios & WCAG AA/AAA",
+        "Dark mode construction (not inversion)",
+        "Colour and state"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Functional Palette",
+          "brief": "Build a complete functional palette for a product — including its dark mode — from scratch.",
+          "deliverable": "Palette spec: primitives → semantic tokens → both modes + contrast audit table.",
+          "acceptance_criteria": [
+            "All text/background pairs pass AA",
+            "Dark mode is constructed (elevation logic), not inverted",
+            "Semantic layer means a rebrand wouldn't break the system"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "VIS": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Gestalt & Visual Hierarchy",
+      "lore": "The eye groups before the mind reads. Proximity, similarity, closure — these laws run whether you design with them or against them. Fixing hierarchy without adding or removing anything is the purest test of whether you actually control them.",
+      "theory": [
+        "Proximity, similarity, closure, continuity, figure-ground",
+        "Visual weight",
+        "Scanning behaviour",
+        "The squint test"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Gestalt Moves Only",
+          "brief": "Fix the hierarchy of three dense screens using Gestalt moves only — no adding, no removing content.",
+          "deliverable": "Three before/afters, each move labeled with its principle.",
+          "acceptance_criteria": [
+            "Content inventory identical before/after",
+            "Every change names its principle",
+            "Squint-test screenshots included as proof"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "VIS": 2 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Iconography & Data Visualisation",
+      "lore": "Icons are typography's cousins — they live or die by shared discipline: one grid, one stroke, one optical size. And a chart is a sentence about data; decoration that carries no data is a lie told in ink.",
+      "theory": [
+        "Icon grids & stroke consistency",
+        "Icon systems vs one-offs",
+        "Chart selection logic",
+        "Data-ink ratio",
+        "Honest visualisation (no distortion)"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "mini_boss",
+          "name": "The Armory",
+          "brief": "Design a 12-icon set on a shared grid + a chart suite (4 chart types) for one dashboard.",
+          "deliverable": "Icon set with construction grid + chart suite with usage rules.",
+          "acceptance_criteria": [
+            "Icons share stroke, corner, and optical size discipline",
+            "Each chart type earns its place (a violation if a pie chart appears without defense)",
+            "Zero decoration that carries no data"
+          ],
+          "est_minutes": 210,
+          "xp": 200,
+          "stat_weights": { "VIS": 4 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "The Linear Standard",
+    "brief": "Recreate Linear's visual quality without copying — design one complete screen of a different product (your choice) that would survive next to Linear in a screenshot lineup.",
+    "deliverable": "The screen (light + dark) + a written breakdown of what makes Linear's craft work and how you achieved the same qualities differently.",
+    "acceptance_criteria": [
+      "Not a reskin — different product, different palette, different type",
+      "The breakdown names ≥6 concrete craft techniques (not 'it's clean')",
+      "Dark and light are both first-class",
+      "The Critic will compare it to Linear at 100% zoom — pixel discipline is the pass bar"
+    ],
+    "est_minutes": 240,
+    "xp": 500,
+    "stat_weights": { "VIS": 5 },
+    "rationale_required": true
+  }
+}

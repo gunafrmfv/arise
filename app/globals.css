@@ -1,0 +1,199 @@
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Base */
+  --void: #04070d;
+  --abyss: #070d18;
+  --panel: #0a1322;
+  --panel-edge: #14304f;
+  --panel-glow: rgba(56, 182, 255, 0.14);
+  /* System blue */
+  --sys-blue: #38b6ff;
+  --sys-bright: #7bd3ff;
+  --sys-deep: #1272b8;
+  /* Text */
+  --text-hi: #e6f1fb;
+  --text-mid: #9db4cc;
+  --text-low: #5a7290;
+  /* Semantic — approval is BLUE, not green (canon). No green anywhere. */
+  --approve: #38b6ff;
+  --revise: #f5b84a;
+  --reject: #ff4d5e;
+  --penalty: #ff4d5e;
+  --monarch: #8b5cf6; /* Monarch-tier moments only */
+  --gate: #22d3ee;
+}
+
+html,
+body {
+  background: var(--void);
+  color: var(--text-hi);
+  font-family: "Inter", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  min-height: 100%;
+}
+
+.font-system {
+  font-family: "Rajdhani", "Inter", sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.sys-label {
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* System panel: sharp corners with notched top-left, holo edge */
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--panel-edge);
+  clip-path: polygon(14px 0, 100% 0, 100% 100%, 0 100%, 0 14px);
+  position: relative;
+}
+
+.panel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 14px;
+  right: 0;
+  height: 1px;
+  background: rgba(56, 182, 255, 0.3);
+  pointer-events: none;
+}
+
+.panel-active {
+  box-shadow: 0 0 24px var(--panel-glow);
+}
+
+/* Primary button: transparent fill, 1px blue border, glow on hover */
+.btn-sys {
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: transparent;
+  border: 1px solid var(--sys-blue);
+  color: var(--sys-blue);
+  padding: 0.5rem 1.25rem;
+  transition: box-shadow 0.2s ease-out, background 0.2s ease-out;
+  cursor: pointer;
+}
+
+.btn-sys:hover {
+  box-shadow: 0 0 14px var(--panel-glow), inset 0 0 8px rgba(56, 182, 255, 0.08);
+}
+
+.btn-sys:disabled {
+  border-color: var(--text-low);
+  color: var(--text-low);
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.btn-sys-danger {
+  border-color: var(--reject);
+  color: var(--reject);
+}
+
+.btn-sys-confirm {
+  background: var(--sys-blue);
+  color: var(--void);
+}
+
+.btn-sys-confirm:hover {
+  background: var(--sys-bright);
+}
+
+/* XP bar */
+.xp-bar {
+  height: 6px;
+  background: var(--abyss);
+  border: 1px solid var(--panel-edge);
+  position: relative;
+  overflow: hidden;
+}
+
+.xp-bar-fill {
+  height: 100%;
+  background: var(--sys-blue);
+  box-shadow: 2px 0 6px var(--sys-bright);
+  transition: width 0.8s ease-out;
+}
+
+input,
+textarea,
+select {
+  background: var(--abyss);
+  border: 1px solid var(--panel-edge);
+  color: var(--text-hi);
+  padding: 0.5rem 0.75rem;
+  outline: none;
+  width: 100%;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--sys-blue);
+  box-shadow: 0 0 8px var(--panel-glow);
+}
+
+::selection {
+  background: var(--sys-deep);
+  color: var(--text-hi);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--abyss);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--panel-edge);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--sys-deep);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3 {
+  font-family: "Rajdhani", sans-serif;
+  color: var(--text-hi);
+  margin: 0.75em 0 0.35em;
+}
+.markdown-body p,
+.markdown-body li {
+  color: var(--text-mid);
+  line-height: 1.6;
+  margin: 0.35em 0;
+}
+.markdown-body ul,
+.markdown-body ol {
+  padding-left: 1.25em;
+  list-style: disc;
+}
+.markdown-body code {
+  background: var(--abyss);
+  border: 1px solid var(--panel-edge);
+  padding: 0.1em 0.35em;
+  font-size: 0.85em;
+}

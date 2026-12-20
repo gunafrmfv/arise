@@ -1,0 +1,101 @@
+{
+  "D": {
+    "name": "RANK-UP EVALUATION: D-Rank — Explorer",
+    "brief": "The System has watched you learn what the craft is. Now prove you can think in it. Take one product you use weekly and produce a founder-facing brief: what the product actually is (features → user value → business value), where its experience gap costs it money, and the one problem you would bet on fixing first — argued in business outcomes, with zero tool-talk. This is Arc 0, integrated, under one roof.",
+    "deliverable": "Founder-facing brief (2-3 pages) + mandatory rationale.",
+    "acceptance_criteria": [
+      "The product's value chain is mapped accurately",
+      "The experience gap is traced to a user goal and a business cost",
+      "The chosen problem survives the 'so what?' test",
+      "Zero tool or deliverable jargon anywhere"
+    ],
+    "xp": 1000
+  },
+  "C": {
+    "name": "RANK-UP EVALUATION: C-Rank — Practitioner",
+    "brief": "Problems and users, together, under pressure. The Critic hands you a cold scenario at start (seed/scenarios/rankup-c.md): a product with churn evidence, angry reviews, and a founder's pet theory. Diagnose the real problem, design the research that would confirm or kill your diagnosis, and write the user-evidence brief a team could act on. Arcs 1 and 2 are being examined simultaneously — problem craft and research craft must both clear the bar.",
+    "deliverable": "Diagnosis + assumption map + research plan (participants, methods, guide excerpts) + mandatory rationale.",
+    "acceptance_criteria": [
+      "Diagnosis is grounded in the scenario evidence, solution-free",
+      "The founder's pet theory is addressed with evidence, not deference",
+      "Research plan matches method to question type",
+      "Interview guide excerpts contain zero leading questions"
+    ],
+    "xp": 1000
+  },
+  "B": {
+    "name": "RANK-UP EVALUATION: B-Rank — Product Designer",
+    "brief": "Structure, logic, and speed — the working core of the craft. Design a small but complete product slice: the IA (sitemap + nav model), the workflow logic (states, roles, edge cases) for its core loop, and the annotated wireflow that carries both. One artifact, three disciplines, no gaps between them. The Critic checks that the wireframes obey the IA and the IA obeys the logic.",
+    "deliverable": "IA package + workflow spec + annotated wireflow + mandatory rationale.",
+    "acceptance_criteria": [
+      "The three layers agree — no wireframe contradicts the stated IA or logic",
+      "Edge cases from the workflow appear in the wireflow",
+      "Navigation model justified against alternatives",
+      "A developer could start building from the package"
+    ],
+    "xp": 1000
+  },
+  "A": {
+    "name": "RANK-UP EVALUATION: A-Rank — Senior Product Designer",
+    "brief": "Interaction, visual craft, and systems thinking at production grade. Take one screen-flow from your B-Rank evaluation (or a new product slice) and finish it completely: full interaction specs, visual design at the Linear bar in light and dark, built on your own token architecture. The Critic will zoom to 100% and check that every state, easing, and spacing value is on-system and intentional.",
+    "deliverable": "Finished flow (interaction specs + visual design + tokens) + mandatory rationale.",
+    "acceptance_criteria": [
+      "No missing states on any component",
+      "Both modes first-class, contrast AA everywhere",
+      "Every value traces to a token; deviations are flagged optical corrections",
+      "The rationale defends the three hardest decisions with trade-offs"
+    ],
+    "xp": 1000
+  },
+  "S": {
+    "name": "RANK-UP EVALUATION: S-Rank — Lead Designer",
+    "brief": "Leads are judged by what they enable, not what they draw. Produce a lead's package for a product initiative: the enterprise-grade design direction (one keystone screen), the strategy memo (metrics, priorities, the bets not taken), and the research plan that de-risks it. Then write the delegation brief that would let another designer execute the rest without you. Arcs 9-11, integrated.",
+    "deliverable": "Keystone screen + strategy memo + research plan + delegation brief + mandatory rationale.",
+    "acceptance_criteria": [
+      "The strategy memo's metrics are causal, owned, and counter-measured",
+      "The keystone screen demonstrates enterprise density mastery",
+      "The research plan would genuinely de-risk the direction",
+      "The delegation brief passes the 'execute without me' test"
+    ],
+    "xp": 1000
+  },
+  "NATIONAL": {
+    "name": "RANK-UP EVALUATION: National Level — Design Architect",
+    "brief": "Brand, conversion, and motion — the surfaces where design meets the market. Take one realistic property you control (the example design studio or the example localization app) and deliver the market-facing system: brand application, a conversion-designed page shipped or ship-ready, and the motion language that carries the brand into the product. Coherence across all three is the examination.",
+    "deliverable": "Brand application set + conversion page + motion spec + mandatory rationale.",
+    "acceptance_criteria": [
+      "One recognizable brand voice across all artifacts",
+      "Every conversion-page element survives 'what does this earn?'",
+      "Motion tokens integrate with the existing system",
+      "The package would win against studios competing for the same client"
+    ],
+    "xp": 1000
+  },
+  "MONARCH_CANDIDATE": {
+    "name": "RANK-UP EVALUATION: Monarch Candidate — Product Strategist",
+    "brief": "Collaboration and commerce, proven in the field. Present the complete commercial trail of one real engagement: how it was sold (discovery through proposal), how it was built (handoff through QA with a developer), and what the business learned (retro against your own playbooks). The Critic examines whether your systems produced the outcome or merely witnessed it.",
+    "deliverable": "The engagement trail (sales artifacts, collaboration artifacts, retro) + mandatory rationale.",
+    "acceptance_criteria": [
+      "Every stage ran through your documented systems",
+      "The developer's honest assessment is included, unfiltered",
+      "The retro changed at least one playbook, with diffs",
+      "Commercial outcome stated in numbers"
+    ],
+    "xp": 1000
+  },
+  "SHADOW_MONARCH": {
+    "name": "FINAL EVALUATION: SHADOW MONARCH",
+    "brief": "One real, paid, shipped project — judged end-to-end against everything. Problem framing (Arc 1), research (2, 11), IA (3), workflow (4), interaction (5, 6), visual craft (7), systems (8), strategy (10), brand coherence (12), conversion (13), motion (14), collaboration (15), commercial execution (16), operations (17). The Critic reviews the complete trail and renders a final verdict. Conditions: Arc 17 cleared · all six stats ≥ 60 · at least one A-rank Gate cleared.",
+    "deliverable": "The project, the trail, and a written account of who you were at E-Rank versus who is submitting this.",
+    "acceptance_criteria": [
+      "The Critic applies every rubric it has ever used, simultaneously",
+      "No single dimension below the production bar",
+      "The written account is judged for honesty, not triumph"
+    ],
+    "xp": 1000,
+    "conditions": {
+      "all_stats_min": 60,
+      "a_rank_gate_cleared": true
+    }
+  }
+}

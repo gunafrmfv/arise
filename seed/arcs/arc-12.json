@@ -1,0 +1,138 @@
+{
+  "arc": 12,
+  "name": "Branding",
+  "purpose": "Strategy, identity, voice, and system — culminating in a complete brand identity for an example design studio.",
+  "stats": ["VIS"],
+  "episodes": [
+    {
+      "name": "Brand Strategy",
+      "lore": "A brand is a position held on purpose. 'For everyone' is for no one; an archetype that never changes a decision is a poster, not a strategy. An example design studio's brand starts here — with who it refuses to serve.",
+      "theory": [
+        "Positioning",
+        "Brand archetypes",
+        "Values & personality",
+        "Audience definition",
+        "Competitive brand mapping"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Studio Strategy One-Pager",
+          "brief": "Write the brand strategy one-pager for an example design studio — ready to use.",
+          "deliverable": "Positioning statement, archetype, personality sliders, audience, competitive map.",
+          "acceptance_criteria": [
+            "Positioning names who it's for AND who it's not for",
+            "Archetype choices manifest in concrete behaviours, not adjectives",
+            "Competitive map includes actual studios you'd lose deals to"
+          ],
+          "est_minutes": 150,
+          "xp": 100,
+          "stat_weights": { "VIS": 1, "STG": 2 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Identity Systems",
+      "lore": "Apply logo-system thinking to a realistic product (such as a localization app) — this episode formalizes and pressure-tests that discipline. Twenty genuinely divergent concepts is the honesty test: ten rotations of one mark means one idea wearing costumes. Every survivor must hold at 16 pixels, in one colour, forever.",
+      "theory": [
+        "Logo systems (mark, wordmark, lockups)",
+        "Construction & clear space",
+        "Variants: light/dark/mono/favicon",
+        "File format systems",
+        "Scalability testing"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "Twenty Wide, Three Deep",
+          "brief": "Logo exploration for the example design studio: 20 concepts wide → 3 directions deep.",
+          "deliverable": "Exploration board + 3 developed directions with construction grids.",
+          "acceptance_criteria": [
+            "The 20 are genuinely divergent (a violation if 10 are the same mark rotated)",
+            "Each direction has a stated idea, not just a look",
+            "All 3 survive at 16px and in single colour"
+          ],
+          "est_minutes": 300,
+          "xp": 100,
+          "stat_weights": { "VIS": 3 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Voice & Tone",
+      "lore": "Voice is who the brand is; tone is how it reads the room. One voice, many tones — a win, an apology, and a routine update should be recognizably the same speaker. And if it could be any studio's website, it is no one's voice at all.",
+      "theory": [
+        "Verbal identity",
+        "Messaging pillars",
+        "Tone spectrum (contexts change tone, not voice)",
+        "Naming principles"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "practice",
+          "name": "The Voice Guide",
+          "brief": "The example design studio's voice guide + the same announcement written in three tones (win, apology, routine update).",
+          "deliverable": "Voice guide + tone samples.",
+          "acceptance_criteria": [
+            "Voice traits come with do/don't sentence pairs",
+            "The three samples are recognizably one voice",
+            "Nothing reads like every other studio ('we craft digital experiences' is an instant violation)"
+          ],
+          "est_minutes": 120,
+          "xp": 80,
+          "stat_weights": { "COM": 2, "VIS": 1 },
+          "critic_review": true
+        }
+      ]
+    },
+    {
+      "name": "Brand Systems & Applications",
+      "lore": "Identity is proven in application: the proposal cover a client actually opens, the invoice that arrives after the win, the profile a stranger judges in three seconds. Coherence without monotony — the system flexes, the brand holds.",
+      "theory": [
+        "Colour & type as brand systems",
+        "Brand architecture",
+        "Application consistency",
+        "Brand guidelines documents"
+      ],
+      "examples": [],
+      "quests": [
+        {
+          "type": "mini_boss",
+          "name": "The Five Faces",
+          "brief": "Apply the emerging example design studio brand to five touchpoints: website hero, proposal cover, invoice, social profile, email signature.",
+          "deliverable": "Five applications.",
+          "acceptance_criteria": [
+            "System coherence without repetition-fatigue",
+            "The proposal cover upgrade is measured against your existing proposal template",
+            "Each application usable tomorrow"
+          ],
+          "est_minutes": 210,
+          "xp": 200,
+          "stat_weights": { "VIS": 4 },
+          "critic_review": true,
+          "rationale_required": true
+        }
+      ]
+    }
+  ],
+  "boss_battle": {
+    "name": "The Sigil",
+    "brief": "Complete the example design studio brand: strategy → identity → guidelines. Deliver it as a production-ready studio identity.",
+    "deliverable": "Final identity (full logo system, colour, type) + brand guidelines document + all five applications finalized.",
+    "acceptance_criteria": [
+      "The Critic judges it against studios that win international work",
+      "Guidelines are complete enough that a contractor could produce on-brand work",
+      "Stakeholder or peer sign-off recorded",
+      "The guidelines PDF enters the Shadow Army — and the world"
+    ],
+    "est_minutes": 300,
+    "xp": 500,
+    "stat_weights": { "VIS": 5 },
+    "rationale_required": true
+  }
+}
